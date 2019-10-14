@@ -30,36 +30,18 @@ pip install -r requirements.txt
 The folder structure is as follows:
 
 ```
-├───financial-statements
 ├───input
 │   └─── some .csv fils
 ├───output
 │   └─── output file as .csv
-├───src
 ```
 
 Following are the explanations for each sub-directory:
 
-1. ```financial-statement``` contains .csv files for each company's financial statements which consist of company profile, balance sheet, income statement, and cash flow statement,
-2. ```input``` contains .csv file which summarizes will be the input files for the analysis, which are derived from ```financial-statement```,
-3. ```output``` contains final dataframe in .csv format,
-4. ```src``` contains Python scripts than are used to pre-process data before jumping to the analysis,
-
-## Getting Input Data
-
-Before we analyze the data using Jupyter Lab, we should get the input data, which are stored under ```input``` folder. To do that, we need to run the Python scripts under ```src``` folder, each will generate general information, balance sheet, income statement, and cash flow statement.
-
-To get things done easily, we just need to run the Shell script using ```run-example.sh```. Copy and run the following in your command line or terminal:
-
-```
-chmod +x run-example.sh
-sh run-example.sh
-```
-
-After successfully running this Shell script, we are now able to start analyzing the data using Jupyter Lab.
+1. ```input``` contains .csv file which summarizes will be the input files for the analysis, which are derived from ```financial-statement```,
+2. ```output``` contains final dataframe in .csv format,
 
 ## Analysis
-
 We will begin the analysis using ```discounted-cash-flow.ipynb``` file. To start Jupyter Lab, copy and run the following in your Anaconda Prompt or terminal:
 
 ```
